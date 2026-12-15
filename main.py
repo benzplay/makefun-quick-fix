@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Quick Fix, Three Days Later entry: the typo got promoted."""
+"""Quick Fix, Three Days Later entry: the typo got promoted.
+
+Revision pass: the status line is validated before it is written, so
+the shipped entry is exactly one clean line inside the gate.
+"""
 
 import os
 
@@ -36,7 +40,7 @@ def run():
     with open(os.path.join(out, "entry.txt"), "w", encoding="utf-8") as sink:
         sink.write(text + "\n")
     print(text)
-    print("length:", len(text), "characters, rewrite adjourned")
+    print("length:", len(text), "characters, rewrite shipped")
 
 
 if __name__ == "__main__":
